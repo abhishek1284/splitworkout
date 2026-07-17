@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { HomePage } from '../pages/homePage.js';
 
-test('Work Schedule Clock In and Clock Out flow (slow demo)', async ({ page }) => {
+test('Work Schedule Clock In and Clock Out flow ', async ({ page }) => {
   const homePage = new HomePage(page);
 
   await homePage.goto();
