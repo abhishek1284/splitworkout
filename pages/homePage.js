@@ -27,7 +27,7 @@ export class HomePage {
     await this.page.waitForTimeout(2000);
   }
 
-  // ✅ Fill today’s date
+  // Fill today’s date
   async fillTodayDate() {
     const today = new Date();
     const yyyy = today.getFullYear();
@@ -40,7 +40,7 @@ export class HomePage {
     await this.page.waitForTimeout(2000);
   }
 
-  // ✅ Fill a unique date (tomorrow, next week, or random offset)
+  // Fill a unique date (tomorrow, next week, or random offset)
   async fillUniqueDate(offsetDays = 1) {
     const date = new Date();
     date.setDate(date.getDate() + offsetDays);

@@ -15,10 +15,10 @@ test('Add people, select payer, click person, and create split', async ({ page }
   // Step 2: Fill payment details with dropdown selection
   await payPage.fillPaymentDetails('Dinner at Cafe', 1200, 'Zaas');
 
-  // Step 3: Click multiple people after dropdown
-//   await payPage.clickPerson('Bob');
-//   await payPage.clickPerson('Abhishek');
-//   await payPage.clickPerson('Bikram');
+  // // Step 3: Click multiple people after dropdown
+  // await payPage.clickPerson('Bob');
+  // await payPage.clickPerson('Abhishek');
+  // await payPage.clickPerson('Bikram');
 
 
   // Step 4: Click Create Split button
