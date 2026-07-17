@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { HomePage } from '../pages/homepage.js';
+import { HomePage } from '../pages/homePage.js';
 
 test('Work Schedule Clock In and Clock Out flow with unique date', async ({ page }) => {
   const homePage = new HomePage(page);
